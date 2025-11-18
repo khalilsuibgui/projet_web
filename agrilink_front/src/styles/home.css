@@ -1,0 +1,223 @@
+.page {
+  background: #f2e8cf;
+  color: #386641;
+  font-family: "Lato", sans-serif;
+}
+
+/* HERO ========================= */
+.hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 7%;
+  transform: translateY(-50%);
+  color: white;
+  max-width: 480px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-family: "Merriweather", serif;
+  font-weight: bold;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.hero-buttons .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  margin-top: 18px;
+  margin-right: 12px;
+  text-decoration: none;
+}
+
+.btn.primary {
+  background: #A7C957;
+  color: #386641;
+}
+
+.btn.secondary {
+  background: #ffffff;
+  color: #386641;
+}
+
+/* SECTIONS ====================== */
+.section {
+  padding: 60px 40px;
+}
+
+.section-title {
+  font-size: 36px;
+  font-family: "Merriweather", serif;
+  margin-bottom: 15px;
+}
+
+.section-text {
+  max-width: 700px;
+  margin-bottom: 25px;
+}
+
+.learn-more {
+  padding: 10px 20px;
+  background: #6A994E;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+}
+
+/* IMAGE GRID ==================== */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.image-grid img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* STATS ========================= */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+  font-size: 30px;
+  font-family: "Merriweather";
+}
+
+/* PROMISE ======================= */
+.promise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.promise-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.promise-card .emoji {
+  font-size: 40px;
+}
+
+/* BLOG ========================== */
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  padding-bottom: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.blog-card h3 {
+  padding: 12px;
+  font-size: 18px;
+  font-family: "Merriweather";
+}
+
+.read-more {
+  color: #386641;
+  font-weight: bold;
+  margin-left: 12px;
+}
+
+/* FAQ =========================== */
+.faq-grid {
+  max-width: 800px;
+  margin: auto;
+}
+
+details {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+summary {
+  font-weight: bold;
+}
+
+/* NEWSLETTER ===================== */
+.newsletter {
+  padding: 60px 40px;
+  background: #386641;
+  color: white;
+  text-align: center;
+}
+
+.newsletter-box {
+  margin-top: 20px;
+}
+
+.newsletter-box input {
+  padding: 12px;
+  border-radius: 12px;
+  width: 250px;
+  border: none;
+}
+
+.newsletter-box button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  border-radius: 12px;
+  background: #A7C957;
+  color: #386641;
+  font-weight: bold;
+  border: none;
+}

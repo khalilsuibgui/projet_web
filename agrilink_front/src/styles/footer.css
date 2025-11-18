@@ -1,0 +1,64 @@
+.footer {
+  background-color: #386641;
+  color: #F2E8CF;
+  padding: 50px 40px;
+  margin-top: 80px;
+}
+
+.footer-top {
+  text-align: center;
+}
+
+.footer-title {
+  font-size: 26px;
+  font-family: "Merriweather", serif;
+}
+
+.newsletter {
+  margin-top: 15px;
+}
+
+.newsletter input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  width: 220px;
+}
+
+.newsletter button {
+  padding: 10px 18px;
+  background-color: #A7C957;
+  color: #386641;
+  border: none;
+  border-radius: 8px;
+  margin-left: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.col h4 {
+  font-size: 20px;
+  font-family: "Merriweather";
+}
+
+.col a {
+  display: block;
+  margin-top: 8px;
+  color: #F2E8CF;
+  text-decoration: none;
+}
+
+.col a:hover {
+  color: #A7C957;
+}
+
+copyright {
+  text-align: center;
+  margin-top: 40px;
+}

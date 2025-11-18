@@ -1,0 +1,56 @@
+.header {
+  padding: 20px;
+  background: #386641;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.username {
+  margin-left: 10px;
+  font-style: italic;
+}
+
+.logout-btn {
+  margin-left: 10px;
+  background: #bc4749;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: #a63e3f;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.producer-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: 10px;
+  border: 2px solid white;
+}
+.profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: 10px;
+  border: 2px solid white;
+}

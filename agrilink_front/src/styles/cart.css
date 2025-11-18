@@ -1,0 +1,57 @@
+.page-cart {
+  padding: 40px;
+  background: #f2e8cf;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  font-family: "Merriweather";
+  color: #386641;
+}
+
+.cart-box {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.qty-box button {
+  padding: 5px 10px;
+  background: #386641;
+  color: #F2E8CF;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.qty-box span {
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.cart-total {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.btn-order {
+  padding: 12px 25px;
+  background: #A7C957;
+  border: none;
+  color: #386641;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+}

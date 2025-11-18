@@ -1,0 +1,49 @@
+.producer-container {
+  width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.producer-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2d4f2f;
+}
+
+.producer-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.producer-form input,
+.producer-form select,
+.producer-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  font-size: 16px;
+}
+
+.preview {
+  width: 150px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.save-btn {
+  background: #2d7a2d;
+  color: white;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+
+.save-btn:disabled {
+  background: gray;
+}
